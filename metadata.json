@@ -1,0 +1,8 @@
+{
+  "name": "Easy Travel Guide",
+  "description": "App de viagem para os alunos da Estácio de Sá participando da viagem a Foz do Iguaçu em outubro de 2026.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
