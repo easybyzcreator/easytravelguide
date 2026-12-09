@@ -3,13 +3,13 @@
   "name": "Easy Travel Guide",
   "icons": [
     {
-      "src": "https://i.ibb.co/4wF8GKbq/pwa-etg.png",
+      "src": "https://raw.githubusercontent.com/easybyzcreator/imagens/b3f82b0861a80f5ef408357e479ba01d5cd42b1d/pwa%20etg.png",
       "type": "image/png",
       "sizes": "192x192",
       "purpose": "any maskable"
     },
     {
-      "src": "https://i.ibb.co/4wF8GKbq/pwa-etg.png",
+      "src": "https://raw.githubusercontent.com/easybyzcreator/imagens/b3f82b0861a80f5ef408357e479ba01d5cd42b1d/pwa%20etg.png",
       "type": "image/png",
       "sizes": "512x512",
       "purpose": "any maskable"

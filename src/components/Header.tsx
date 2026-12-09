@@ -1,6 +1,7 @@
 import { useState, useEffect } from "react";
 import { Clock, Calendar } from "lucide-react";
 import { TRIP_META } from "../data";
+import fozHeaderImg from "../assets/images/foz_iguacu_header_1796775860034.jpg";
 
 export default function Header() {
   const [timeLeft, setTimeLeft] = useState({
@@ -48,7 +49,7 @@ export default function Header() {
       <div className="relative flex-1 flex items-center py-8 md:py-12">
         {/* Background image - Stunning Foz do Iguaçu Cataratas landscape */}
         <img 
-          src="https://i.ibb.co/k2yjCDGf/foz.png" 
+          src={fozHeaderImg} 
           alt="Cataratas do Iguaçu" 
           referrerPolicy="no-referrer"
           className="absolute inset-0 w-full h-full object-cover object-center opacity-85 animate-fadeIn"
@@ -67,13 +68,13 @@ export default function Header() {
                 Easy Travel Guide
               </span>
               <span className="bg-[#0B3A26]/70 text-[#4ade80] text-[10px] md:text-xs font-black px-2.5 py-1 rounded-full tracking-wider uppercase border border-[#4ade80]/20 flex items-center gap-1 backdrop-blur-sm">
-                ✈️ FOZ DO IGUAÇU 2026
+                ✈️ FOZ DO IGUAÇU 2027
               </span>
             </div>
 
             <div className="space-y-1.5">
               <h1 className="text-2xl md:text-3.5xl font-black text-white tracking-tight leading-tight uppercase font-serif drop-shadow-md">
-                Viagem Foz do Iguaçu 2026
+                Viagem Foz do Iguaçu 2027
               </h1>
               <p className="text-stone-200 text-xs md:text-sm font-semibold max-w-xl leading-relaxed drop-shadow">
                 Uma jornada incrível de natureza, compras e cultura
@@ -81,7 +82,7 @@ export default function Header() {
             </div>
             
             <div className="flex items-center gap-1.5 text-[11px] md:text-xs font-bold text-[#D4AF37] uppercase tracking-wider">
-              <span>Período: 12 a 15 de Outubro de 2026</span>
+              <span>Período: 13 a 16 de Dezembro de 2027</span>
             </div>
           </div>
 

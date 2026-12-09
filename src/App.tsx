@@ -37,14 +37,14 @@ function ContactsCard({ className = "" }: { className?: string }) {
       <div className="space-y-2 pt-1">
         {/* Patricia */}
         <a 
-          href="https://wa.me/5519997474575?text=Oi%20Pati%2C%20sou%20aluno%20da%20Est%C3%A1cio%20de%20S%C3%A1%2C%20Viagem%20a%20Foz%20do%20Igua%C3%A7u%2C%20outubro%20de%202026" 
+          href="https://wa.me/5519997474575?text=Oi%20Pati%2C%20sou%20aluno%20da%20Est%C3%A1cio%20de%20S%C3%A1%2C%20Viagem%20a%20Foz%20do%20Igua%C3%A7u%2C%20dezembro%20de%202027" 
           target="_blank" 
           rel="noopener noreferrer"
           className="flex items-center justify-between p-2.5 rounded-xl border border-stone-100 bg-emerald-50/10 hover:bg-emerald-50/40 transition-all group"
         >
           <div className="flex items-center gap-2.5">
             <img 
-              src="https://i.ibb.co/4wF8GKbq/pwa-etg.png" 
+              src="https://raw.githubusercontent.com/easybyzcreator/imagens/b3f82b0861a80f5ef408357e479ba01d5cd42b1d/pwa%20etg.png" 
               alt="Patricia - Easy Travel Guide" 
               referrerPolicy="no-referrer"
               className="w-8 h-8 rounded-full bg-white border border-stone-100 p-0.5 object-contain shrink-0"
@@ -235,28 +235,28 @@ export default function App() {
     },
     { 
       id: "day1" as TabId, 
-      label: "Dia 1 - 12 de Outubro", 
+      label: "Dia 1 - 13 de Dezembro", 
       subtitle: "Chegada e 3 Fronteiras",
       icon: Calendar, 
       color: "text-[#7A9A5F] bg-emerald-50" 
     },
     { 
       id: "day2" as TabId, 
-      label: "Dia 2 - 13 de Outubro", 
+      label: "Dia 2 - 14 de Dezembro", 
       subtitle: "Cataratas e Parque das Aves",
       icon: Calendar, 
       color: "text-[#D4AF37] bg-amber-50" 
     },
     { 
       id: "day3" as TabId, 
-      label: "Dia 3 - 14 de Outubro", 
+      label: "Dia 3 - 15 de Dezembro", 
       subtitle: "Paraguai e Itaipu",
       icon: Calendar, 
       color: "text-red-500 bg-red-50" 
     },
     { 
       id: "day4" as TabId, 
-      label: "Dia 4 - 15 de Outubro", 
+      label: "Dia 4 - 16 de Dezembro", 
       subtitle: "Cataratas Arg e Retorno",
       icon: Calendar, 
       color: "text-purple-500 bg-purple-50" 

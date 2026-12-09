@@ -1,11 +1,11 @@
 export const TRIP_META = {
   header: {
-    university: "ESTÁCIO DE SÁ | FOZ DO IGUAÇU - OUTUBRO DE 2026",
+    university: "ESTÁCIO DE SÁ | FOZ DO IGUAÇU - DEZEMBRO DE 2027",
     title: "VIAGEM A FOZ DO IGUAÇU"
   },
   dates: {
-    start: "2026-10-12T05:30:00-03:00", // October 12th, 2026 at 5:30 AM (meeting time)
-    startVoo: "2026-10-12T08:30:00-03:00"
+    start: "2027-12-13T05:30:00-03:00", // December 13th, 2027 at 5:30 AM (meeting time)
+    startVoo: "2027-12-13T08:30:00-03:00"
   }
 };
 
@@ -32,7 +32,7 @@ export const RECOMENDACOES_GERAIS = {
 export const DIAS_ITINERARIO = [
   {
     dayNum: 1,
-    date: "12 de Outubro",
+    date: "13 de Dezembro",
     title: "Aeroporto, Check-in no Hotel e Marco das Três Fronteiras",
     intro: "Chegada da comitiva, acomodação e início da imersão cultural no Ponto do Pôr do Sol e espetáculo cultural das Três Fronteiras.",
     schedule: [
@@ -59,7 +59,7 @@ export const DIAS_ITINERARIO = [
   },
   {
     dayNum: 2,
-    date: "13 de Outubro",
+    date: "14 de Dezembro",
     title: "Parque das Aves, Cataratas Brasil e Macuco Safari",
     intro: "Dia dedicado à biodiversidade da Mata Atlântica e à experiência visual no lado brasileiro do Parque Nacional do Iguaçu.",
     schedule: [
@@ -89,7 +89,7 @@ export const DIAS_ITINERARIO = [
   },
   {
     dayNum: 3,
-    date: "14 de Outubro",
+    date: "15 de Dezembro",
     title: "Compras em Ciudad del Este e Complexo Usina de Itaipu",
     intro: "Travessia da Ponte da Amizade para compras no Paraguai pela manhã e visita técnica/turística à maior geradora de energia limpa do planeta no fim da tarde.",
     schedule: [
@@ -116,7 +116,7 @@ export const DIAS_ITINERARIO = [
   },
   {
     dayNum: 4,
-    date: "15 de Outubro",
+    date: "16 de Dezembro",
     title: "Cataratas do Lado Argentino e Retorno",
     intro: "Check-out do hotel e travessia da fronteira para visitar as passarelas superiores e a Garganta do Diabo em Puerto Iguazú.",
     schedule: [
@@ -182,25 +182,25 @@ export const BAGAGEM_INFO = {
 };
 
 export const EMBARQUE_INFO = {
-  intro: "O voo de ida para Foz do Iguaçu será às 08h30. Como viajaremos em grupo, todos deverão estar no terminal do Aeroporto Internacional de Viracopos (VCP) às 05h30 da manhã de quinta-feira, 12 de outubro, com documento original com foto, bagagem e itens pessoais organizados. Chegar com antecedência é essencial para o check-in e a organização coletiva.",
+  intro: "O voo de ida para Foz do Iguaçu será às 08h30. Como viajaremos em grupo, todos deverão estar no terminal do Aeroporto Internacional de Viracopos (VCP) às 05h30 da manhã de segunda-feira, 13 de dezembro, com documento original com foto, bagagem e itens pessoais organizados. Chegar com antecedência é essencial para o check-in e a organização coletiva.",
   voos: {
     ida: {
       titulo: "IDA",
       cia: "AZUL AD 4200",
-      data: "Quinta-feira, 12 de outubro",
+      data: "Segunda-feira, 13 de dezembro",
       origemCod: "VCP",
       origemCidade: "Campinas",
       origemHora: "08h30",
       destinoCod: "IGU",
       destinoCidade: "Foz do Iguaçu",
       destinoHora: "10h10",
-      apresentacao: "12 de Outubro às 05h30",
+      apresentacao: "13 de Dezembro às 05h30",
       aviso: "Voo Direto"
     },
     volta: {
       titulo: "VOLTA",
       cia: "AZUL AD 4201",
-      data: "Domingo, 15 de outubro",
+      data: "Quinta-feira, 16 de dezembro",
       origemCod: "IGU",
       origemCidade: "Foz do Iguaçu",
       origemHora: "19h45",
@@ -236,7 +236,7 @@ export const EMBARQUE_INFO = {
     "Mantenha documentos de identificação, dinheiro e objetos de valor sempre com você"
   ],
   retornoRio: [
-    "No domingo, o grupo seguirá das atividades na Argentina diretamente para o aeroporto de Foz (IGU), sem retornar ao hotel",
+    "Na quinta-feira, o grupo seguirá das atividades na Argentina diretamente para o aeroporto de Foz (IGU), sem retornar ao hotel",
     "Deixe documentos, casaco e itens necessários para o voo de volta na mochila de mão",
     "Mantenha o celular carregado para o desembarque e aviso aos familiares",
     "Identifique e confira sua mala na esteira antes de deixar a área de desembarque em Viracopos",
